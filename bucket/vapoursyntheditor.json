@@ -1,12 +1,12 @@
 {
-    "version": "19",
+    "version": "19-mod-6.10",
     "description": "An editor for editing and previewing VapourSynth scripts",
-    "homepage": "https://bitbucket.org/mystery_keeper/vapoursynth-editor/",
+    "homepage": "https://github.com/YomikoR/VapourSynth-Editor",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://bitbucket.org/mystery_keeper/vapoursynth-editor/downloads/VapourSynthEditor-r19-64bit.7z",
-            "hash": "43bc782772bc4f3a717ef6d9622b24ca905919bfd0423b1760e76f9bd34b91c2"
+            "url": "https://github.com/YomikoR/VapourSynth-Editor/releases/download/R19-mod-6.10/VapourSynth.Editor-r19-mod-6.10.7z",
+            "hash": "b1505ced5abdc804337a655bfeaa1406b3c855969963a50e22210a4e3553b0c9"
         }
     },
     "shortcuts": [
@@ -16,13 +16,13 @@
         ]
     ],
     "checkver": {
-        "url": "https://bitbucket.org/mystery_keeper/vapoursynth-editor/downloads/?tab=tags",
-        "regex": "<td class=\"name\">r(\\d+)<\\/td>"
+        "github": "https://github.com/YomikoR/VapourSynth-Editor",
+        "regex": "tag/R(\\d+-mod-[\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://bitbucket.org/mystery_keeper/vapoursynth-editor/downloads/VapourSynthEditor-r$version-64bit.7z"
+                "url": "https://github.com/YomikoR/VapourSynth-Editor/releases/download/R$version/VapourSynth.Editor-r$version.7z"
             }
         }
     }
