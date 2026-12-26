@@ -1,4 +1,5 @@
 {
+    "##": "Deprecated 2026-12-27: The repository is archived and its releases were removed.",
     "version": "2.1.5",
     "description": "A little program that downloads all the recent item sets and imports them in to your League of Legends to use within game.",
     "homepage": "https://github.com/dustinblackman/Championify",
