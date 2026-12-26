@@ -1,10 +1,10 @@
 {
-    "version": "2.38",
+    "version": "2.40",
     "description": "Lossless audio editor and recorder for MP3 files.",
-    "homepage": "http://mpesch3.de",
+    "homepage": "https://mpesch3.de/",
     "license": "Freeware",
-    "url": "https://www.fosshub.com/mp3DirectCut.html/mp3DC238.exe",
-    "hash": "34004b9d2479546c8467a60d4c444a3e81372468de457f2c918b181b7832b53e",
+    "url": "https://delivery2.filecroco.com/kits_a/mp3DC_240.exe",
+    "hash": "fbc96b6730b8caa317ea563a0cfcbb23da7338472e592972c5925452c728003c",
     "installer": {
         "script": [
             "Expand-7zipArchive -Path \"$dir\\$fname\" -Removal",
@@ -29,11 +29,8 @@
         "Recording",
         "mp3DirectCut.ini"
     ],
-    "checkver": {
-        "url": "https://www.fosshub.com/mp3DirectCut.html",
-        "regex": "\"softwareVersion\">([\\d.]+)<"
-    },
+    "checkver": "Download mp3DirectCut</h2>\\s*Version ([\\d.]+)",
     "autoupdate": {
-        "url": "https://www.fosshub.com/mp3DirectCut.html/mp3DC$cleanVersion.exe"
+        "url": "https://delivery2.filecroco.com/kits_a/mp3DC_$cleanVersion.exe"
     }
 }
