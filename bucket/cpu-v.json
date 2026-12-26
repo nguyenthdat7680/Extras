@@ -1,18 +1,23 @@
 {
-    "version": "10",
+    "version": "3.0.1",
     "description": "Detect CPU Hardware Virtualization support / state.",
     "homepage": "https://leomoon.com/downloads/desktop-apps/leomoon-cpu-v/",
     "license": "Unknown",
-    "url": "https://leomoon.com/static/?file=leomoon-cpu-v_win.zip#/dl.zip",
-    "hash": "f899c78c1600beb6df038d9506cba2f8275e7621ca16ff53d74acfa99f6e46bd",
+    "url": "https://github.com/leomoon-studios/leomoon-cpu-v/releases/download/v3.0.1/leomoon-cpu-v-3.0.1-windows-x86-portable.zip",
+    "hash": "1c277f83546b597d1106c7568e0b55555ff0387f74e9a42e8b6182e6102a4267",
     "shortcuts": [
         [
             "LeoMoon CPU-V.exe",
             "CPU-V"
         ]
     ],
-    "checkver": "([\\d.]+):",
+    "checkver": {
+        "github": "https://github.com/leomoon-studios/leomoon-cpu-v"
+    },
     "autoupdate": {
-        "url": "https://leomoon.com/static/?file=leomoon-cpu-v_win.zip#/dl.zip"
+        "url": "https://github.com/leomoon-studios/leomoon-cpu-v/releases/download/v$version/leomoon-cpu-v-$version-windows-x86-portable.zip",
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
     }
 }
