@@ -1,4 +1,8 @@
 {
+    "##": [
+        "Deprecated 2026-12-27: FastGlacier has been discontinued and the download was removed.",
+        "See https://s3browser.com/amazon-s3-glacier-vault-migration.aspx"
+    ],
     "version": "4.1.5",
     "description": "A freeware Windows Client for Amazon Glacier.",
     "homepage": "https://fastglacier.com",
